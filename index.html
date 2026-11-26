@@ -1,0 +1,1941 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Verbos Auxiliares del Idioma Inglés | Profe Josué (Josbrevar07)
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <style>
+      :root {
+        --bg: #f1f5f9;
+        --surface: #ffffff;
+        --surface-alt: #e2e8f0;
+        --surface-soft: #f8fafc;
+        --text: #0f172a;
+        --text-muted: #475569;
+        --primary: #2563eb;
+        --primary-dark: #1d4ed8;
+        --secondary: #0ea5e9;
+        --accent: #f59e0b;
+        --success: #10b981;
+        --danger: #ef4444;
+        --purple: #8b5cf6;
+        --border: #cbd5e1;
+        --shadow: 0 12px 28px -8px rgba(15, 23, 42, 0.1);
+        --radius: 18px;
+      }
+
+      [data-theme="dark"] {
+        --bg: #0b1120;
+        --surface: #131c31;
+        --surface-alt: #1e293b;
+        --surface-soft: #172136;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --primary: #3b82f6;
+        --primary-dark: #60a5fa;
+        --secondary: #38bdf8;
+        --accent: #fbbf24;
+        --border: #334155;
+        --shadow: 0 14px 32px -8px rgba(0, 0, 0, 0.55);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        transition:
+          background 0.3s,
+          color 0.3s;
+      }
+
+      /* TOPBAR */
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+      [data-theme="dark"] .topbar {
+        background: rgba(19, 28, 49, 0.92);
+      }
+
+      .topbar-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0.8rem 1.2rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        font-weight: 800;
+        font-size: 1.08rem;
+        color: var(--primary);
+        text-decoration: none;
+      }
+
+      .brand-icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        color: #fff;
+        display: grid;
+        place-items: center;
+        font-size: 1.1rem;
+      }
+
+      .nav-pills {
+        display: flex;
+        gap: 0.45rem;
+        flex-wrap: wrap;
+      }
+
+      .nav-pills a {
+        text-decoration: none;
+        font-size: 0.85rem;
+        font-weight: 700;
+        padding: 0.45rem 0.8rem;
+        border-radius: 10px;
+        color: var(--text-muted);
+        transition: all 0.2s;
+      }
+
+      .nav-pills a:hover {
+        background: var(--surface-alt);
+        color: var(--primary);
+      }
+
+      .btn-icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 11px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        color: var(--text);
+        cursor: pointer;
+        display: grid;
+        place-items: center;
+      }
+
+      /* HERO */
+      .hero {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 2.5rem 1.2rem 1.5rem;
+        text-align: center;
+      }
+
+      .badge-profe {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: rgba(37, 99, 235, 0.12);
+        color: var(--primary);
+        padding: 0.4rem 1rem;
+        border-radius: 999px;
+        font-weight: 800;
+        font-size: 0.84rem;
+        margin-bottom: 0.9rem;
+      }
+
+      .hero h1 {
+        font-size: clamp(1.9rem, 4vw, 2.95rem);
+        font-weight: 800;
+        line-height: 1.18;
+        margin-bottom: 0.75rem;
+      }
+
+      .hero h1 span {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .hero p {
+        max-width: 700px;
+        margin: 0 auto 1.5rem;
+        color: var(--text-muted);
+        font-size: 1.03rem;
+      }
+
+      /* MODULE CONTAINER */
+      .module {
+        max-width: 1180px;
+        margin: 0 auto 2.5rem;
+        padding: 0 1.2rem;
+      }
+
+      .module-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 1.85rem;
+        box-shadow: var(--shadow);
+      }
+
+      .module-header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        padding-bottom: 1.15rem;
+        margin-bottom: 1.5rem;
+        border-bottom: 2px solid var(--surface-alt);
+      }
+
+      .module-step {
+        font-size: 0.78rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--secondary);
+        display: block;
+        margin-bottom: 0.2rem;
+      }
+
+      .module-header h2 {
+        font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+        font-weight: 800;
+      }
+
+      /* CONCEPT CARDS (SUSTANTIVO, ADJETIVO, VERBO) */
+      .concepts-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1rem;
+        margin-bottom: 1.75rem;
+      }
+
+      .concept-box {
+        background: var(--surface-soft);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 1.2rem;
+        transition: transform 0.2s;
+      }
+
+      .concept-box:hover {
+        transform: translateY(-3px);
+      }
+
+      .concept-box h3 {
+        font-size: 1.08rem;
+        font-weight: 800;
+        color: var(--primary);
+        margin-bottom: 0.35rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .tag-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin-top: 0.75rem;
+      }
+
+      .chip-audio {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        color: var(--text);
+        padding: 0.3rem 0.65rem;
+        border-radius: 8px;
+        font-size: 0.82rem;
+        font-weight: 700;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        transition: all 0.2s;
+      }
+
+      .chip-audio:hover {
+        background: var(--primary);
+        color: #fff;
+        border-color: var(--primary);
+      }
+
+      /* PRONOUN EXPLORER */
+      .pronoun-explorer {
+        background: var(--surface-soft);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 1.35rem;
+      }
+
+      .pronoun-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin: 0.85rem 0 1.15rem;
+      }
+
+      .p-btn {
+        padding: 0.55rem 1.05rem;
+        border-radius: 12px;
+        border: 2px solid var(--border);
+        background: var(--surface);
+        color: var(--text);
+        font-weight: 800;
+        font-size: 0.95rem;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+
+      .p-btn.active,
+      .p-btn:hover {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #fff;
+      }
+
+      .pronoun-result {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 0.85rem;
+      }
+
+      .p-stat {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 0.85rem 1rem;
+        border-radius: 13px;
+      }
+
+      .p-stat small {
+        display: block;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--text-muted);
+        text-transform: uppercase;
+      }
+
+      .p-stat strong {
+        font-size: 1.08rem;
+        color: var(--primary);
+      }
+
+      /* CONTROL TABS & SWITCHES */
+      .control-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-bottom: 1.35rem;
+        background: var(--surface-soft);
+        padding: 0.85rem;
+        border-radius: 15px;
+        border: 1px solid var(--border);
+      }
+
+      .seg-group {
+        display: inline-flex;
+        background: var(--surface);
+        padding: 0.25rem;
+        border-radius: 11px;
+        border: 1px solid var(--border);
+        flex-wrap: wrap;
+      }
+
+      .seg-btn {
+        padding: 0.45rem 0.9rem;
+        border: none;
+        background: transparent;
+        color: var(--text-muted);
+        font-weight: 700;
+        font-size: 0.85rem;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+
+      .seg-btn.active {
+        background: var(--primary);
+        color: #fff;
+      }
+
+      /* PROFE TIP CALLOUT */
+      .profe-note {
+        background: rgba(245, 158, 11, 0.12);
+        border-left: 4px solid var(--accent);
+        padding: 0.95rem 1.15rem;
+        border-radius: 0 13px 13px 0;
+        margin-bottom: 1.35rem;
+        font-size: 0.94rem;
+      }
+
+      .profe-note strong {
+        color: #b45309;
+      }
+      [data-theme="dark"] .profe-note strong {
+        color: var(--accent);
+      }
+
+      /* SENTENCE ROWS */
+      .sentence-list {
+        display: grid;
+        gap: 0.7rem;
+      }
+
+      .sentence-item {
+        background: var(--surface-soft);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 0.9rem 1.1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .en-phrase {
+        font-size: 1.06rem;
+        font-weight: 800;
+      }
+
+      .hl-aux {
+        color: var(--primary);
+        background: rgba(37, 99, 235, 0.12);
+        padding: 0.1rem 0.42rem;
+        border-radius: 6px;
+      }
+
+      .hl-neg {
+        color: var(--danger);
+        background: rgba(239, 68, 68, 0.12);
+        padding: 0.1rem 0.42rem;
+        border-radius: 6px;
+      }
+
+      .hl-ing {
+        color: var(--success);
+        background: rgba(16, 185, 129, 0.14);
+        padding: 0.1rem 0.42rem;
+        border-radius: 6px;
+      }
+
+      .es-phrase {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+      }
+
+      /* TO DO vs NORMAL & ERROR HUNTER */
+      .split-two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.25rem;
+      }
+
+      .compare-box {
+        background: var(--surface-soft);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 1.25rem;
+      }
+
+      .trap-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 13px;
+        padding: 0.9rem 1rem;
+        margin-top: 0.75rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+      }
+
+      .wrong-strike {
+        text-decoration: line-through;
+        color: var(--danger);
+        font-weight: 700;
+      }
+
+      .right-fix {
+        color: var(--success);
+        font-weight: 800;
+      }
+
+      .btn-fix {
+        background: var(--primary);
+        color: #fff;
+        border: none;
+        padding: 0.45rem 0.85rem;
+        border-radius: 9px;
+        font-weight: 700;
+        font-size: 0.82rem;
+        cursor: pointer;
+      }
+
+      /* QUIZ ARENA */
+      .quiz-card {
+        background: linear-gradient(135deg, #1e3a8a, #0f172a);
+        color: #fff;
+        border-radius: 24px;
+        padding: 2rem;
+        box-shadow: var(--shadow);
+      }
+
+      .quiz-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1.25rem;
+      }
+
+      .score-pill {
+        background: rgba(255, 255, 255, 0.14);
+        padding: 0.45rem 0.95rem;
+        border-radius: 999px;
+        font-weight: 800;
+        font-size: 0.9rem;
+      }
+
+      .quiz-q-box {
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 18px;
+        padding: 1.5rem;
+      }
+
+      .quiz-opts-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 0.75rem;
+        margin-top: 1.1rem;
+      }
+
+      .q-opt-btn {
+        background: rgba(255, 255, 255, 0.95);
+        color: #0f172a;
+        border: 2px solid transparent;
+        padding: 0.85rem 1rem;
+        border-radius: 12px;
+        font-weight: 800;
+        font-size: 0.95rem;
+        cursor: pointer;
+        text-align: left;
+        transition: transform 0.15s;
+      }
+
+      .q-opt-btn:hover:not(:disabled) {
+        transform: translateY(-2px);
+      }
+      .q-opt-btn.correct {
+        background: #10b981;
+        color: #fff;
+      }
+      .q-opt-btn.wrong {
+        background: #ef4444;
+        color: #fff;
+      }
+
+      /* SIGNATURE JOSBREVAR07 FOOTER */
+      footer {
+        background: #0f172a;
+        color: #e2e8f0;
+        padding: 2.5rem 1.2rem 1.8rem;
+        border-top: 4px solid var(--primary);
+        margin-top: 3rem;
+      }
+
+      .footer-grid {
+        max-width: 1180px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1.5rem;
+      }
+
+      .social-links {
+        display: flex;
+        gap: 0.65rem;
+        flex-wrap: wrap;
+      }
+
+      .social-links a {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        background: #1e293b;
+        color: #fff;
+        display: grid;
+        place-items: center;
+        text-decoration: none;
+        font-size: 1.1rem;
+        transition:
+          background 0.2s,
+          transform 0.2s;
+      }
+
+      .social-links a:hover {
+        background: var(--primary);
+        transform: translateY(-3px);
+      }
+
+      .footer-copy {
+        max-width: 1180px;
+        margin: 1.5rem auto 0;
+        padding-top: 1.1rem;
+        border-top: 1px solid #1e293b;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        font-size: 0.85rem;
+        color: #94a3b8;
+        gap: 0.5rem;
+      }
+
+      @media (max-width: 820px) {
+        .split-two {
+          grid-template-columns: 1fr;
+        }
+        .nav-pills {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="#" class="brand">
+          <span class="brand-icon"
+            ><i class="fa-solid fa-graduation-cap"></i
+          ></span>
+          <span>Verbos Auxiliares • Profe Josué</span>
+        </a>
+        <nav class="nav-pills">
+          <a href="#mod-base">1. Bases y Pronombres</a>
+          <a href="#mod-tobe">2. To Be</a>
+          <a href="#mod-todo">3. To Do / Did</a>
+          <a href="#mod-tohave">4. To Have</a>
+          <a href="#mod-quiz">5. Reto Final</a>
+        </nav>
+        <button
+          class="btn-icon"
+          id="themeBtn"
+          title="Cambiar modo claro/oscuro"
+          aria-label="Cambiar tema"
+        >
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="badge-profe">
+        <i class="fa-solid fa-bolt"></i> Basado en la Guía Oficial de
+        Josbrevar07
+      </div>
+      <h1>Domina los <span>Verbos Auxiliares</span> del Inglés Paso a Paso</h1>
+      <p>
+        Aprende con las explicaciones claras del Profe Josué: cómo funcionan
+        <strong>be</strong>, <strong>do</strong> y <strong>have</strong> en
+        presente y pasado, dónde va la negación y cuándo un verbo auxiliar
+        <em>no tiene traducción</em>.
+      </p>
+    </section>
+
+    <!-- MÓDULO 1: CONCEPTOS ESENCIALES Y PRONOMBRES -->
+    <section class="module" id="mod-base">
+      <div class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-step">Paso 1 • Fundamentos</span>
+            <h2>Conceptos Esenciales y Pronombres</h2>
+          </div>
+          <span
+            style="
+              font-size: 0.85rem;
+              color: var(--text-muted);
+              font-weight: 700;
+            "
+          >
+            <i class="fa-solid fa-volume-high"></i> Haz clic en las palabras
+            para escuchar
+          </span>
+        </div>
+
+        <div class="concepts-grid">
+          <div class="concept-box">
+            <h3><i class="fa-solid fa-cube"></i> Sustantivo (Noun)</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted)">
+              Es <strong>todo lo que nos rodea</strong>: cosas, objetos,
+              personas, animales y lugares.
+            </p>
+            <div class="tag-chips">
+              <button class="chip-audio" onclick="speak('Book')">
+                <i class="fa-solid fa-volume-high"></i> Book (Libro)
+              </button>
+              <button class="chip-audio" onclick="speak('House')">
+                <i class="fa-solid fa-volume-high"></i> House (Casa)
+              </button>
+              <button class="chip-audio" onclick="speak('Dog')">
+                <i class="fa-solid fa-volume-high"></i> Dog (Perro)
+              </button>
+            </div>
+          </div>
+
+          <div class="concept-box">
+            <h3><i class="fa-solid fa-palette"></i> Adjetivo (Adjective)</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted)">
+              Es una <strong>característica</strong>: grande, pequeño, alto,
+              bonito, importante, feliz.
+            </p>
+            <div class="tag-chips">
+              <button class="chip-audio" onclick="speak('Happy')">
+                <i class="fa-solid fa-volume-high"></i> Happy (Feliz)
+              </button>
+              <button class="chip-audio" onclick="speak('Important')">
+                <i class="fa-solid fa-volume-high"></i> Important
+              </button>
+              <button class="chip-audio" onclick="speak('Good')">
+                <i class="fa-solid fa-volume-high"></i> Good (Bueno)
+              </button>
+            </div>
+          </div>
+
+          <div class="concept-box">
+            <h3><i class="fa-solid fa-person-running"></i> Verbo (Verb)</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted)">
+              Es <strong>acción</strong> (realizar o llevar a cabo algo):
+              caminar, correr, aprender, manejar.
+            </p>
+            <div class="tag-chips">
+              <button class="chip-audio" onclick="speak('Learn')">
+                <i class="fa-solid fa-volume-high"></i> Learn (Aprender)
+              </button>
+              <button class="chip-audio" onclick="speak('Drive')">
+                <i class="fa-solid fa-volume-high"></i> Drive (Manejar)
+              </button>
+              <button class="chip-audio" onclick="speak('Read')">
+                <i class="fa-solid fa-volume-high"></i> Read (Leer)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPLORADOR INTERACTIVO DE PRONOMBRES -->
+        <div class="pronoun-explorer">
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              flex-wrap: wrap;
+              gap: 0.5rem;
+            "
+          >
+            <h3 style="font-size: 1.1rem; font-weight: 800">
+              <i class="fa-solid fa-users" style="color: var(--primary)"></i>
+              Explorador de Pronombres (Singulares y Plurales)
+            </h3>
+            <span style="font-size: 0.83rem; color: var(--text-muted)"
+              >Selecciona un pronombre para ver su conjugación exacta</span
+            >
+          </div>
+
+          <div class="pronoun-buttons" id="pronounBtns"></div>
+
+          <div class="pronoun-result" id="pronounDetails"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÓDULO 2: VERBO AUXILIAR TO BE -->
+    <section class="module" id="mod-tobe">
+      <div class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-step"
+              >Paso 2 • Ser o Estar + Gerundio (-ing)</span
+            >
+            <h2>Laboratorio del Verbo Auxiliar "To Be"</h2>
+          </div>
+        </div>
+
+        <div class="profe-note">
+          <strong
+            ><i class="fa-solid fa-lightbulb"></i> Regla de Oro del Profe
+            Josué:</strong
+          >
+          En inglés, la negación (<strong>not</strong>) va
+          <strong>después</strong> del verbo auxiliar (<em
+            >She is <u>not</u> a bad person</em
+          >), mientras que en español va antes del verbo (<em
+            >Ella <u>no</u> es una mala persona</em
+          >). Además, cuando agregamos <strong>-ing</strong> a otro verbo,
+          equivale al gerundio español <strong>"-ando / -iendo"</strong>.
+        </div>
+
+        <div class="control-bar">
+          <div class="seg-group" id="tobeTenseGroup">
+            <button class="seg-btn active" data-tense="present">
+              Presente (am / is / are)
+            </button>
+            <button class="seg-btn" data-tense="past">
+              Pasado (was / were)
+            </button>
+          </div>
+
+          <div class="seg-group" id="tobeFormGroup">
+            <button class="seg-btn active" data-form="aff">
+              Afirmativa (+)
+            </button>
+            <button class="seg-btn" data-form="neg">Negación (+ not)</button>
+            <button class="seg-btn" data-form="ques">Pregunta (?)</button>
+          </div>
+
+          <div class="seg-group" id="tobeIngGroup">
+            <button class="seg-btn active" data-mode="simple">
+              Simple (Ser / Estar)
+            </button>
+            <button class="seg-btn" data-mode="ing">
+              + Otro verbo con "-ing"
+            </button>
+          </div>
+        </div>
+
+        <div class="sentence-list" id="tobeExamplesList"></div>
+      </div>
+    </section>
+
+    <!-- MÓDULO 3: VERBO AUXILIAR TO DO / DID -->
+    <section class="module" id="mod-todo">
+      <div class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-step"
+              >Paso 3 • Presente (Do/Does) y Pasado (Did)</span
+            >
+            <h2>Verbo Auxiliar "To Do" y "Did" (¡No tiene traducción!)</h2>
+          </div>
+        </div>
+
+        <div class="profe-note">
+          <strong
+            ><i class="fa-solid fa-triangle-exclamation"></i> ¡Cuidado con este
+            detalle!</strong
+          >
+          Como verbo normal, <em>to do</em> significa
+          <strong>"hacer"</strong> (<em>I do my homework</em> = Yo hago mi
+          tarea). Pero cuando hay <strong>otro verbo</strong> en una pregunta o
+          negación, <strong>do / does / did</strong> es un verbo auxiliar y
+          <strong>NO posee traducción</strong>. ¡Y el otro verbo siempre vuelve
+          a su <strong>forma base normal</strong>!
+        </div>
+
+        <div class="split-two">
+          <!-- COMPARADOR: VERBO NORMAL VS AUXILIAR -->
+          <div class="compare-box">
+            <h3
+              style="
+                font-size: 1.08rem;
+                font-weight: 800;
+                margin-bottom: 0.75rem;
+              "
+            >
+              <i
+                class="fa-solid fa-magnifying-glass"
+                style="color: var(--primary)"
+              ></i>
+              ¿Normal o Auxiliar?
+            </h3>
+
+            <div class="sentence-item" style="margin-bottom: 0.75rem">
+              <div>
+                <div class="en-phrase">
+                  I <span class="hl-ing">do</span> my homework.
+                </div>
+                <div class="es-phrase">
+                  <strong>Verbo normal:</strong> Sí tiene traducción ("Yo
+                  <u>hago</u> mi tarea").
+                </div>
+              </div>
+              <button class="chip-audio" onclick="speak('I do my homework')">
+                <i class="fa-solid fa-volume-high"></i>
+              </button>
+            </div>
+
+            <div class="sentence-item" style="margin-bottom: 0.75rem">
+              <div>
+                <div class="en-phrase">
+                  <span class="hl-aux">Do</span> you <u>eat</u> pizza?
+                </div>
+                <div class="es-phrase">
+                  <strong>Verbo auxiliar:</strong> Sin traducción (existe otro
+                  verbo: <em>eat</em>).
+                </div>
+              </div>
+              <button class="chip-audio" onclick="speak('Do you eat pizza?')">
+                <i class="fa-solid fa-volume-high"></i>
+              </button>
+            </div>
+
+            <div class="sentence-item" style="margin-bottom: 0.75rem">
+              <div>
+                <div class="en-phrase">
+                  Does Josué <span class="hl-aux">go</span> to university?
+                </div>
+                <div class="es-phrase">
+                  No, he <span class="hl-neg">does not (doesn't)</span>. He
+                  works.
+                </div>
+              </div>
+              <button
+                class="chip-audio"
+                onclick="
+                  speak(
+                    'Does Josue go to university? No, he does not. He works.',
+                  )
+                "
+              >
+                <i class="fa-solid fa-volume-high"></i>
+              </button>
+            </div>
+
+            <div class="sentence-item">
+              <div>
+                <div class="en-phrase">
+                  <span class="hl-aux">Did</span> you <u>go</u> to the park
+                  yesterday?
+                </div>
+                <div class="es-phrase">
+                  <strong>Auxiliar en pasado:</strong> Sin traducción;
+                  <em>go</em> queda en forma base.
+                </div>
+              </div>
+              <button
+                class="chip-audio"
+                onclick="speak('Did you go to the park yesterday?')"
+              >
+                <i class="fa-solid fa-volume-high"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- CAZADOR DE ERRORES INTERACTIVO (SLIDES 41, 47, 48) -->
+          <div class="compare-box">
+            <h3
+              style="
+                font-size: 1.08rem;
+                font-weight: 800;
+                margin-bottom: 0.35rem;
+              "
+            >
+              <i
+                class="fa-solid fa-wand-magic-sparkles"
+                style="color: var(--accent)"
+              ></i>
+              Cazador de Errores del Profe
+            </h3>
+            <p
+              style="
+                font-size: 0.88rem;
+                color: var(--text-muted);
+                margin-bottom: 0.5rem;
+              "
+            >
+              Cuando usamos <strong>do / does / did</strong>, el verbo
+              acompañante va en su forma base. ¡Haz clic para corregir las
+              trampas de tus apuntes!
+            </p>
+            <div id="trapsContainer"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÓDULO 4: VERBO AUXILIAR TO HAVE -->
+    <section class="module" id="mod-tohave">
+      <div class="module-card">
+        <div class="module-header">
+          <div>
+            <span class="module-step">Paso 4 • Presente Perfecto</span>
+            <h2>Verbo Auxiliar "To Have": ¿"Tener" o "Haber"?</h2>
+          </div>
+        </div>
+
+        <div class="profe-note">
+          <strong
+            ><i class="fa-solid fa-key"></i> Cómo reconocerlo al
+            instante:</strong
+          >
+          Si después de <strong>have / has</strong> sigue un objeto o sustantivo
+          (sin participio), significa <strong>TENER</strong> (no es auxiliar).
+          Si sigue un <strong>participio pasado</strong> (terminaciones en
+          español <em>-ado, -ido, -to, -so, -cho</em>), entonces es el auxiliar
+          <strong>HABER</strong>.
+        </div>
+
+        <div class="control-bar">
+          <div class="seg-group" id="haveTypeGroup">
+            <button class="seg-btn active" data-htype="tener">
+              1. Have / Has = TENER (Verbo Normal)
+            </button>
+            <button class="seg-btn" data-htype="haber">
+              2. Have / Has = HABER (Verbo Auxiliar + Participio)
+            </button>
+            <button class="seg-btn" data-htype="haber-neg">
+              3. Negación (Have / Has + not + Participio)
+            </button>
+          </div>
+        </div>
+
+        <div class="sentence-list" id="haveExamplesList"></div>
+      </div>
+    </section>
+
+    <!-- MÓDULO 5: RETO FINAL DEL PROFE JOSUÉ -->
+    <section class="module" id="mod-quiz">
+      <div class="quiz-card">
+        <div class="quiz-top">
+          <div>
+            <span
+              style="
+                font-size: 0.8rem;
+                font-weight: 800;
+                text-transform: uppercase;
+                color: #38bdf8;
+              "
+            >
+              <i class="fa-solid fa-trophy"></i> Evaluación Interactiva
+            </span>
+            <h2 style="font-size: 1.7rem; font-weight: 800">
+              Reto Final: Verbos Auxiliares
+            </h2>
+          </div>
+          <div style="display: flex; gap: 0.65rem; flex-wrap: wrap">
+            <span class="score-pill"
+              ><i class="fa-solid fa-star" style="color: #fbbf24"></i> Puntos:
+              <span id="qScore">0</span></span
+            >
+            <span class="score-pill"
+              ><i class="fa-solid fa-fire" style="color: #fb923c"></i> Racha:
+              <span id="qStreak">0</span></span
+            >
+            <span class="score-pill"
+              >Pregunta <span id="qNum">1</span> /
+              <span id="qTotal">8</span></span
+            >
+          </div>
+        </div>
+
+        <div class="quiz-q-box" id="quizBox">
+          <div style="font-size: 1.18rem; font-weight: 800" id="qText">
+            Cargando...
+          </div>
+          <div class="quiz-opts-grid" id="qOpts"></div>
+          <div
+            id="qFeedback"
+            style="margin-top: 1rem; font-weight: 700; min-height: 1.5rem"
+          ></div>
+          <button
+            id="qNextBtn"
+            style="
+              margin-top: 0.9rem;
+              background: #38bdf8;
+              color: #0f172a;
+              border: none;
+              padding: 0.65rem 1.25rem;
+              border-radius: 11px;
+              font-weight: 800;
+              cursor: pointer;
+              display: none;
+            "
+          >
+            Siguiente Pregunta <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE JOSBREVAR07 FOOTER -->
+    <footer>
+      <div class="footer-grid">
+        <div>
+          <h3 style="font-size: 1.25rem; font-weight: 800; color: #fff">
+            Edited by Josbrevar07
+          </h3>
+          <p style="color: #94a3b8; font-size: 0.92rem; margin-top: 0.25rem">
+            <i class="fa-solid fa-location-dot" style="color: #38bdf8"></i>
+            Santiago de Puriscal, San José, Costa Rica
+          </p>
+        </div>
+
+        <div class="social-links">
+          <a
+            href="https://wa.me/50686917316"
+            target="_blank"
+            rel="noopener"
+            title="WhatsApp (+506 8691-7316)"
+            ><i class="fa-brands fa-whatsapp"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/josbrevar07/"
+            target="_blank"
+            rel="noopener"
+            title="Instagram @josbrevar07"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a
+            href="https://www.facebook.com/josue.brenesvargas"
+            target="_blank"
+            rel="noopener"
+            title="Facebook"
+            ><i class="fa-brands fa-facebook-f"></i
+          ></a>
+          <a
+            href="https://www.youtube.com/@josbrevar0773"
+            target="_blank"
+            rel="noopener"
+            title="YouTube @josbrevar0773"
+            ><i class="fa-brands fa-youtube"></i
+          ></a>
+          <a
+            href="https://clases-de-manejo-personalizadas.com/"
+            target="_blank"
+            rel="noopener"
+            title="Sitio Web Oficial"
+            ><i class="fa-solid fa-globe"></i
+          ></a>
+        </div>
+      </div>
+
+      <div class="footer-copy">
+        <span
+          >© 2026 <strong>Blog del Profe Josué</strong> • Material Didáctico de
+          Inglés</span
+        >
+        <span>Desarrollado por <strong>Josbrevar07</strong></span>
+      </div>
+    </footer>
+
+    <script>
+      // ==========================================
+      // AUDIO EN INGLÉS (SPEECH SYNTHESIS)
+      // ==========================================
+      function speak(text) {
+        if (!("speechSynthesis" in window)) return;
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = "en-US";
+        u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+      }
+
+      // ==========================================
+      // 1. EXPLORADOR DE PRONOMBRES (SLIDES 7, 8, 21, 31, 53)
+      // ==========================================
+      const PRONOUNS = [
+        {
+          p: "I",
+          tipo: "Singular",
+          es: "Yo",
+          bePres: "am",
+          bePast: "was",
+          doPres: "do",
+          havePres: "have",
+        },
+        {
+          p: "She",
+          tipo: "Singular (3ª persona)",
+          es: "Ella",
+          bePres: "is",
+          bePast: "was",
+          doPres: "does",
+          havePres: "has",
+        },
+        {
+          p: "He",
+          tipo: "Singular (3ª persona)",
+          es: "Él",
+          bePres: "is",
+          bePast: "was",
+          doPres: "does",
+          havePres: "has",
+        },
+        {
+          p: "It",
+          tipo: "Singular (Animal, cosa, lugar)",
+          es: "Eso / Ello (animal, objeto, lugar)",
+          bePres: "is",
+          bePast: "was",
+          doPres: "does",
+          havePres: "has",
+        },
+        {
+          p: "You",
+          tipo: "Singular y Plural",
+          es: "Usted, ustedes, tú, vosotros",
+          bePres: "are",
+          bePast: "were",
+          doPres: "do",
+          havePres: "have",
+        },
+        {
+          p: "We",
+          tipo: "Plural",
+          es: "Nosotros, nosotras",
+          bePres: "are",
+          bePast: "were",
+          doPres: "do",
+          havePres: "have",
+        },
+        {
+          p: "They",
+          tipo: "Plural (también plural de 'it')",
+          es: "Ellos, ellas",
+          bePres: "are",
+          bePast: "were",
+          doPres: "do",
+          havePres: "have",
+        },
+      ];
+
+      let selectedPronoun = 0;
+      const pBtnsEl = document.getElementById("pronounBtns");
+      const pDetailsEl = document.getElementById("pronounDetails");
+
+      function renderPronouns() {
+        pBtnsEl.innerHTML = PRONOUNS.map(
+          (item, idx) => `
+        <button class="p-btn ${idx === selectedPronoun ? "active" : ""}" onclick="selectPronoun(${idx})">
+          ${item.p}
+        </button>
+      `,
+        ).join("");
+
+        const cur = PRONOUNS[selectedPronoun];
+        pDetailsEl.innerHTML = `
+        <div class="p-stat"><small>Traducción</small><strong>${cur.es}</strong></div>
+        <div class="p-stat"><small>Número</small><strong>${cur.tipo}</strong></div>
+        <div class="p-stat"><small>To Be (Pres / Pas)</small><strong>${cur.p} ${cur.bePres} / ${cur.bePast}</strong></div>
+        <div class="p-stat"><small>To Do (Pres / Pas)</small><strong>${cur.p} ${cur.doPres} / did</strong></div>
+        <div class="p-stat"><small>To Have (Pres)</small><strong>${cur.p} ${cur.havePres}</strong></div>
+      `;
+      }
+
+      function selectPronoun(idx) {
+        selectedPronoun = idx;
+        speak(PRONOUNS[idx].p);
+        renderPronouns();
+      }
+      renderPronouns();
+
+      // ==========================================
+      // 2. LABORATORIO "TO BE" (SLIDES 12-20, 33-36)
+      // ==========================================
+      const TOBE_DATA = {
+        present: {
+          simple: {
+            aff: [
+              {
+                en: "I <span class='hl-aux'>am</span> happy.",
+                speak: "I am happy.",
+                es: "(Yo) soy/estoy feliz.",
+              },
+              {
+                en: "She <span class='hl-aux'>is</span> my friend.",
+                speak: "She is my friend.",
+                es: "Ella es mi amiga.",
+              },
+              {
+                en: "He <span class='hl-aux'>is</span> in his house.",
+                speak: "He is in his house.",
+                es: "Él está en su casa.",
+              },
+              {
+                en: "It <span class='hl-aux'>is</span> a bear.",
+                speak: "It is a bear.",
+                es: "Es un oso.",
+              },
+              {
+                en: "We <span class='hl-aux'>are</span> in my house.",
+                speak: "We are in my house.",
+                es: "(Nosotros) estamos en mi casa.",
+              },
+              {
+                en: "They <span class='hl-aux'>are</span> friends.",
+                speak: "They are friends.",
+                es: "(Ellos/Ellas) son amigos.",
+              },
+            ],
+            neg: [
+              {
+                en: "I <span class='hl-aux'>am</span> <span class='hl-neg'>not</span> sad.",
+                speak: "I am not sad.",
+                es: "(Yo) no estoy triste.",
+              },
+              {
+                en: "She <span class='hl-aux'>is</span> <span class='hl-neg'>not</span> María.",
+                speak: "She is not Maria.",
+                es: "Ella no es María.",
+              },
+              {
+                en: "It <span class='hl-aux'>is</span> <span class='hl-neg'>not</span> a dog.",
+                speak: "It is not a dog.",
+                es: "No es un perro.",
+              },
+              {
+                en: "You <span class='hl-aux'>are</span> <span class='hl-neg'>not</span> my uncle.",
+                speak: "You are not my uncle.",
+                es: "Usted no es mi tío.",
+              },
+              {
+                en: "They <span class='hl-aux'>are</span> <span class='hl-neg'>not</span> birds.",
+                speak: "They are not birds.",
+                es: "No son pájaros/aves.",
+              },
+            ],
+            ques: [
+              {
+                en: "<span class='hl-aux'>Am</span> I happy?",
+                speak: "Am I happy?",
+                es: "¿Soy/Estoy feliz?",
+              },
+              {
+                en: "<span class='hl-aux'>Is</span> she my friend?",
+                speak: "Is she my friend?",
+                es: "¿Es ella mi amiga?",
+              },
+              {
+                en: "<span class='hl-aux'>Is</span> it a bear?",
+                speak: "Is it a bear?",
+                es: "¿Es un oso?",
+              },
+              {
+                en: "<span class='hl-aux'>Are</span> you María?",
+                speak: "Are you Maria?",
+                es: "¿Es usted María?",
+              },
+              {
+                en: "<span class='hl-aux'>Are</span> they friends?",
+                speak: "Are they friends?",
+                es: "¿Son ellos amigos?",
+              },
+            ],
+          },
+          ing: {
+            aff: [
+              {
+                en: "I <span class='hl-aux'>am</span> <span class='hl-ing'>having</span> a problem.",
+                speak: "I am having a problem.",
+                es: "Estoy teniendo un problema.",
+              },
+              {
+                en: "He <span class='hl-aux'>is</span> <span class='hl-ing'>going</span> to the park.",
+                speak: "He is going to the park.",
+                es: "Él está yendo al parque.",
+              },
+              {
+                en: "She <span class='hl-aux'>is</span> <span class='hl-ing'>learning</span> Dutch.",
+                speak: "She is learning Dutch.",
+                es: "Ella está aprendiendo neerlandés.",
+              },
+              {
+                en: "We <span class='hl-aux'>are</span> <span class='hl-ing'>reading</span> together.",
+                speak: "We are reading together.",
+                es: "Estamos leyendo juntos.",
+              },
+              {
+                en: "They <span class='hl-aux'>are</span> <span class='hl-ing'>riding</span> good motorcycles.",
+                speak: "They are riding good motorcycles.",
+                es: "Ellos están manejando buenas motocicletas.",
+              },
+            ],
+            neg: [
+              {
+                en: "I <span class='hl-aux'>am</span> <span class='hl-neg'>not</span> <span class='hl-ing'>having</span> a problem.",
+                speak: "I am not having a problem.",
+                es: "No estoy teniendo un problema.",
+              },
+              {
+                en: "She <span class='hl-aux'>is</span> <span class='hl-neg'>not</span> <span class='hl-ing'>learning</span> Dutch.",
+                speak: "She is not learning Dutch.",
+                es: "Ella no está aprendiendo neerlandés.",
+              },
+              {
+                en: "You <span class='hl-aux'>are</span> <span class='hl-neg'>not</span> <span class='hl-ing'>writing</span> an article.",
+                speak: "You are not writing an article.",
+                es: "Usted no está escribiendo un artículo.",
+              },
+              {
+                en: "They <span class='hl-aux'>are</span> <span class='hl-neg'>not</span> <span class='hl-ing'>riding</span> good motorcycles.",
+                speak: "They are not riding good motorcycles.",
+                es: "No están manejando buenas motocicletas.",
+              },
+            ],
+            ques: [
+              {
+                en: "<span class='hl-aux'>Is</span> he <span class='hl-ing'>going</span> to the park?",
+                speak: "Is he going to the park?",
+                es: "¿Está él yendo al parque?",
+              },
+              {
+                en: "<span class='hl-aux'>Is</span> she <span class='hl-ing'>learning</span> Dutch?",
+                speak: "Is she learning Dutch?",
+                es: "¿Está ella aprendiendo neerlandés?",
+              },
+              {
+                en: "<span class='hl-aux'>Are</span> they <span class='hl-ing'>working</span>?",
+                speak: "Are they working?",
+                es: "¿Están ellos trabajando?",
+              },
+            ],
+          },
+        },
+        past: {
+          simple: {
+            aff: [
+              {
+                en: "I <span class='hl-aux'>was</span> happy.",
+                speak: "I was happy.",
+                es: "Yo era/fui/estaba/estuve feliz.",
+              },
+              {
+                en: "He <span class='hl-aux'>was</span> in his house.",
+                speak: "He was in his house.",
+                es: "Él estaba/estuvo en su casa.",
+              },
+              {
+                en: "You <span class='hl-aux'>were</span> in the park yesterday.",
+                speak: "You were in the park yesterday.",
+                es: "Usted estuvo en el parque ayer.",
+              },
+              {
+                en: "We <span class='hl-aux'>were</span> in Guanacaste together.",
+                speak: "We were in Guanacaste together.",
+                es: "Estuvimos en Guanacaste juntos.",
+              },
+            ],
+            neg: [
+              {
+                en: "I <span class='hl-aux'>was</span> <span class='hl-neg'>not</span> happy.",
+                speak: "I was not happy.",
+                es: "Yo no estaba/estuve feliz.",
+              },
+              {
+                en: "It <span class='hl-aux'>was</span> <span class='hl-neg'>not</span> a bear.",
+                speak: "It was not a bear.",
+                es: "No era/fue un oso.",
+              },
+              {
+                en: "We <span class='hl-aux'>were</span> <span class='hl-neg'>not</span> in Guanacaste together.",
+                speak: "We were not in Guanacaste together.",
+                es: "No estuvimos en Guanacaste juntos.",
+              },
+            ],
+            ques: [
+              {
+                en: "<span class='hl-aux'>Was</span> she my friend?",
+                speak: "Was she my friend?",
+                es: "¿Era/Fue ella mi amiga?",
+              },
+              {
+                en: "<span class='hl-aux'>Were</span> you in the park yesterday?",
+                speak: "Were you in the park yesterday?",
+                es: "¿Estuviste en el parque ayer?",
+              },
+              {
+                en: "<span class='hl-aux'>Were</span> they bears?",
+                speak: "Were they bears?",
+                es: "¿Eran osos?",
+              },
+            ],
+          },
+          ing: {
+            aff: [
+              {
+                en: "I <span class='hl-aux'>was</span> <span class='hl-ing'>having</span> a problem.",
+                speak: "I was having a problem.",
+                es: "Yo estaba teniendo un problema.",
+              },
+              {
+                en: "He <span class='hl-aux'>was</span> <span class='hl-ing'>learning</span> Dutch.",
+                speak: "He was learning Dutch.",
+                es: "Él estaba aprendiendo neerlandés.",
+              },
+              {
+                en: "We <span class='hl-aux'>were</span> <span class='hl-ing'>reading</span> together.",
+                speak: "We were reading together.",
+                es: "Estábamos leyendo juntos.",
+              },
+              {
+                en: "They <span class='hl-aux'>were</span> <span class='hl-ing'>riding</span> motorbikes.",
+                speak: "They were riding motorbikes.",
+                es: "Ellos estaban manejando motos.",
+              },
+            ],
+            neg: [
+              {
+                en: "She <span class='hl-aux'>was</span> <span class='hl-neg'>not</span> <span class='hl-ing'>going</span> to the park.",
+                speak: "She was not going to the park.",
+                es: "Ella no estaba yendo al parque.",
+              },
+              {
+                en: "You <span class='hl-aux'>were</span> <span class='hl-neg'>not</span> <span class='hl-ing'>writing</span> an article.",
+                speak: "You were not writing an article.",
+                es: "Usted no estaba escribiendo un artículo.",
+              },
+            ],
+            ques: [
+              {
+                en: "<span class='hl-aux'>Was</span> it <span class='hl-ing'>walking</span> slowly?",
+                speak: "Was it walking slowly?",
+                es: "¿Estaba caminando despacio?",
+              },
+              {
+                en: "<span class='hl-aux'>Were</span> they <span class='hl-ing'>riding</span> motorbikes?",
+                speak: "Were they riding motorbikes?",
+                es: "¿Estaban manejando motos?",
+              },
+            ],
+          },
+        },
+      };
+
+      let tbTense = "present",
+        tbForm = "aff",
+        tbMode = "simple";
+
+      function renderToBe() {
+        const list = TOBE_DATA[tbTense][tbMode][tbForm];
+        document.getElementById("tobeExamplesList").innerHTML = list
+          .map(
+            (item) => `
+        <div class="sentence-item">
+          <div>
+            <div class="en-phrase">${item.en}</div>
+            <div class="es-phrase">${item.es}</div>
+          </div>
+          <button class="chip-audio" onclick="speak(\`${item.speak}\`)">
+            <i class="fa-solid fa-volume-high"></i> Escuchar
+          </button>
+        </div>
+      `,
+          )
+          .join("");
+      }
+
+      function bindSegment(groupId, callback) {
+        const group = document.getElementById(groupId);
+        group.querySelectorAll(".seg-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            group
+              .querySelectorAll(".seg-btn")
+              .forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            callback(btn);
+            renderToBe();
+          });
+        });
+      }
+
+      bindSegment("tobeTenseGroup", (b) => (tbTense = b.dataset.tense));
+      bindSegment("tobeFormGroup", (b) => (tbForm = b.dataset.form));
+      bindSegment("tobeIngGroup", (b) => (tbMode = b.dataset.mode));
+      renderToBe();
+
+      // ==========================================
+      // 3. CAZADOR DE ERRORES (SLIDES 41, 47, 48)
+      // ==========================================
+      const TRAPS = [
+        {
+          wrong: "Does she likes to play soccer?",
+          right: "Does she like to play soccer?",
+          fixed: false,
+        },
+        {
+          wrong: "Did you played soccer yesterday?",
+          right: "Did you play soccer yesterday?",
+          fixed: false,
+        },
+        {
+          wrong: "I did not had a laptop last year.",
+          right: "I did not have a laptop last year.",
+          fixed: false,
+        },
+        {
+          wrong: "She did not went to the mall.",
+          right: "She did not go to the mall.",
+          fixed: false,
+        },
+      ];
+
+      function renderTraps() {
+        document.getElementById("trapsContainer").innerHTML = TRAPS.map(
+          (t, i) => `
+        <div class="trap-card">
+          <div>
+            ${
+              t.fixed
+                ? `<span class="right-fix"><i class="fa-solid fa-circle-check"></i> ${t.right}</span>`
+                : `<span class="wrong-strike"><i class="fa-solid fa-circle-xmark"></i> ${t.wrong}</span>`
+            }
+          </div>
+          ${
+            t.fixed
+              ? `<button class="chip-audio" onclick="speak('${t.right}')"><i class="fa-solid fa-volume-high"></i></button>`
+              : `<button class="btn-fix" onclick="fixTrap(${i})">Corregir regla</button>`
+          }
+        </div>
+      `,
+        ).join("");
+      }
+
+      function fixTrap(i) {
+        TRAPS[i].fixed = true;
+        speak(TRAPS[i].right);
+        renderTraps();
+      }
+      renderTraps();
+
+      // ==========================================
+      // 4. LABORATORIO "TO HAVE" (SLIDES 49-62)
+      // ==========================================
+      const HAVE_DATA = {
+        tener: [
+          {
+            en: "We <span class='hl-ing'>have</span> a red car.",
+            speak: "We have a red car.",
+            es: "Tenemos un carro rojo. (No hay participio → es TENER)",
+          },
+          {
+            en: "She <span class='hl-ing'>has</span> a beautiful house.",
+            speak: "She has a beautiful house.",
+            es: "Ella tiene una casa hermosa. (Es TENER)",
+          },
+          {
+            en: "He <span class='hl-ing'>has</span> a black motorbike.",
+            speak: "He has a black motorbike.",
+            es: "Él tiene una motocicleta negra. (Es TENER)",
+          },
+        ],
+        haber: [
+          {
+            en: "I <span class='hl-aux'>have</span> <span class='hl-ing'>bought</span> a car.",
+            speak: "I have bought a car.",
+            es: "Yo he comprado un carro. (Participio 'bought' → es HABER)",
+          },
+          {
+            en: "We <span class='hl-aux'>have</span> <span class='hl-ing'>gone</span> to Heredia several times.",
+            speak: "We have gone to Heredia several times.",
+            es: "Hemos ido a Heredia varias veces.",
+          },
+          {
+            en: "Josué <span class='hl-aux'>has</span> <span class='hl-ing'>taught</span> mathematics.",
+            speak: "Josue has taught mathematics.",
+            es: "Josué ha enseñado matemáticas.",
+          },
+          {
+            en: "She <span class='hl-aux'>has</span> <span class='hl-ing'>eaten</span> the food.",
+            speak: "She has eaten the food.",
+            es: "Ella ha comido la comida.",
+          },
+        ],
+        "haber-neg": [
+          {
+            en: "I <span class='hl-aux'>have</span> <span class='hl-neg'>not</span> <span class='hl-ing'>written</span> a letter to my cousin.",
+            speak: "I have not written a letter to my cousin.",
+            es: "No he escrito una carta a mi primo/prima.",
+          },
+          {
+            en: "They <span class='hl-aux'>have</span> <span class='hl-neg'>not</span> <span class='hl-ing'>eaten</span> octopus.",
+            speak: "They have not eaten octopus.",
+            es: "Ellos no han comido pulpo.",
+          },
+          {
+            en: "It <span class='hl-aux'>has</span> <span class='hl-neg'>not</span> <span class='hl-ing'>played</span> with the ball.",
+            speak: "It has not played with the ball.",
+            es: "No ha jugado con la pelota.",
+          },
+        ],
+      };
+
+      let hType = "tener";
+      function renderHave() {
+        document.getElementById("haveExamplesList").innerHTML = HAVE_DATA[hType]
+          .map(
+            (item) => `
+        <div class="sentence-item">
+          <div>
+            <div class="en-phrase">${item.en}</div>
+            <div class="es-phrase">${item.es}</div>
+          </div>
+          <button class="chip-audio" onclick="speak(\`${item.speak}\`)">
+            <i class="fa-solid fa-volume-high"></i> Escuchar
+          </button>
+        </div>
+      `,
+          )
+          .join("");
+      }
+
+      document
+        .getElementById("haveTypeGroup")
+        .querySelectorAll(".seg-btn")
+        .forEach((btn) => {
+          btn.addEventListener("click", () => {
+            document
+              .getElementById("haveTypeGroup")
+              .querySelectorAll(".seg-btn")
+              .forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            hType = btn.dataset.htype;
+            renderHave();
+          });
+        });
+      renderHave();
+
+      // ==========================================
+      // 5. RETO FINAL DEL PROFE JOSUÉ
+      // ==========================================
+      const QUESTIONS = [
+        {
+          q: "1. En inglés, ¿dónde se coloca generalmente la negación 'not'?",
+          opts: [
+            "Antes del pronombre",
+            "Después del verbo auxiliar",
+            "Al final de la oración",
+            "Antes del sujeto",
+          ],
+          ans: 1,
+          exp: "¡Exacto! En inglés va después del auxiliar (ej. She is not sad).",
+        },
+        {
+          q: "2. En la pregunta 'Do you eat pizza?', ¿qué traducción tiene la palabra 'Do'?",
+          opts: [
+            "Significa 'hacer'",
+            "Significa 'comer'",
+            "No posee traducción (es verbo auxiliar)",
+            "Significa 'tú'",
+          ],
+          ans: 2,
+          exp: "¡Muy bien! Como verbo auxiliar, do/does/did no posee traducción.",
+        },
+        {
+          q: "3. Elige la oración gramaticalmente CORRECTA:",
+          opts: [
+            "Did you played soccer yesterday?",
+            "Does she likes to play soccer?",
+            "I did not have a laptop last year.",
+            "She did not went to the mall.",
+          ],
+          ans: 2,
+          exp: "¡Correcto! Con do/does/did, el verbo que acompaña siempre va en su forma base ('have').",
+        },
+        {
+          q: "4. En 'She has a beautiful house', ¿qué significa 'has'?",
+          opts: [
+            "Ella ha (auxiliar)",
+            "Ella tiene (verbo normal)",
+            "Ella es",
+            "Ella hizo",
+          ],
+          ans: 1,
+          exp: "¡Así es! Como no hay participio pasado después de 'has', significa 'tener'.",
+        },
+        {
+          q: "5. En 'Josué has taught mathematics', ¿qué función cumple 'has'?",
+          opts: [
+            "Verbo auxiliar 'haber' (+ participio)",
+            "Verbo normal 'tener'",
+            "Verbo 'ser o estar'",
+            "Adjetivo",
+          ],
+          ans: 0,
+          exp: "¡Excelente! Está acompañado del participio 'taught' (enseñado), por eso es el auxiliar 'haber'.",
+        },
+        {
+          q: "6. La terminación '-ing' en 'We are reading together' equivale en español a:",
+          opts: [
+            "-ado / -ido",
+            "-ando / -iendo (gerundio)",
+            "-ar / -er / -ir",
+            "Pasado simple",
+          ],
+          ans: 1,
+          exp: "¡Perfecto! Reading = leyendo (-iendo).",
+        },
+        {
+          q: "7. ¿Cuál es la conjugación correcta del verbo 'to be' en pasado para 'We' y 'They'?",
+          opts: ["was", "are", "were", "did"],
+          ans: 2,
+          exp: "¡Correcto! You, We y They usan 'were' en pasado.",
+        },
+        {
+          q: "8. ¿Qué es un sustantivo según la guía del Profe Josué?",
+          opts: [
+            "Una característica como grande o alto",
+            "Todo lo que nos rodea (personas, animales, cosas, lugares)",
+            "Una acción como correr",
+            "Un tiempo verbal",
+          ],
+          ans: 1,
+          exp: "¡Acertaste! Book, house y dog son sustantivos.",
+        },
+      ];
+
+      let curQ = 0,
+        qScore = 0,
+        qStreak = 0;
+      document.getElementById("qTotal").textContent = QUESTIONS.length;
+
+      function loadQuiz() {
+        const item = QUESTIONS[curQ];
+        document.getElementById("qNum").textContent = curQ + 1;
+        document.getElementById("qText").textContent = item.q;
+        document.getElementById("qFeedback").textContent = "";
+        document.getElementById("qNextBtn").style.display = "none";
+
+        document.getElementById("qOpts").innerHTML = item.opts
+          .map(
+            (opt, idx) => `
+        <button class="q-opt-btn" onclick="answerQuiz(${idx}, this)">${opt}</button>
+      `,
+          )
+          .join("");
+      }
+
+      function answerQuiz(idx, btn) {
+        const item = QUESTIONS[curQ];
+        const all = document.querySelectorAll(".q-opt-btn");
+        all.forEach((b) => (b.disabled = true));
+
+        const fb = document.getElementById("qFeedback");
+        if (idx === item.ans) {
+          btn.classList.add("correct");
+          qScore += 10;
+          qStreak += 1;
+          fb.style.color = "#6ee7b7";
+          fb.textContent = item.exp;
+          speak("Excellent!");
+        } else {
+          btn.classList.add("wrong");
+          all[item.ans].classList.add("correct");
+          qStreak = 0;
+          fb.style.color = "#fca5a5";
+          fb.textContent = item.exp;
+        }
+
+        document.getElementById("qScore").textContent = qScore;
+        document.getElementById("qStreak").textContent = qStreak;
+
+        const nextBtn = document.getElementById("qNextBtn");
+        nextBtn.style.display = "inline-block";
+        nextBtn.innerHTML =
+          curQ < QUESTIONS.length - 1
+            ? `Siguiente Pregunta <i class="fa-solid fa-arrow-right"></i>`
+            : `Ver Resultado Final <i class="fa-solid fa-flag-checkered"></i>`;
+      }
+
+      document.getElementById("qNextBtn").addEventListener("click", () => {
+        if (curQ < QUESTIONS.length - 1) {
+          curQ++;
+          loadQuiz();
+        } else {
+          document.getElementById("quizBox").innerHTML = `
+          <div style="text-align: center; padding: 1rem;">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🏆</div>
+            <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">¡Reto Completado!</h3>
+            <p style="font-size: 1.05rem; margin-bottom: 1.25rem;">
+              Obtuviste <strong>${qScore} de ${QUESTIONS.length * 10} puntos</strong> en la guía de Verbos Auxiliares del Profe Josué.
+            </p>
+            <button onclick="restartQuiz()" style="background: #38bdf8; color: #0f172a; border: none; padding: 0.75rem 1.4rem; border-radius: 12px; font-weight: 800; cursor: pointer;">
+              <i class="fa-solid fa-rotate-right"></i> Practicar de Nuevo
+            </button>
+          </div>
+        `;
+        }
+      });
+
+      function restartQuiz() {
+        curQ = 0;
+        qScore = 0;
+        qStreak = 0;
+        document.getElementById("qScore").textContent = 0;
+        document.getElementById("qStreak").textContent = 0;
+        document.getElementById("quizBox").innerHTML = `
+        <div style="font-size: 1.18rem; font-weight: 800;" id="qText"></div>
+        <div class="quiz-opts-grid" id="qOpts"></div>
+        <div id="qFeedback" style="margin-top: 1rem; font-weight: 700; min-height: 1.5rem;"></div>
+        <button id="qNextBtn" style="margin-top: 0.9rem; background: #38bdf8; color: #0f172a; border: none; padding: 0.65rem 1.25rem; border-radius: 11px; font-weight: 800; cursor: pointer; display: none;"></button>
+      `;
+        document.getElementById("qNextBtn").addEventListener("click", () => {
+          if (curQ < QUESTIONS.length - 1) {
+            curQ++;
+            loadQuiz();
+          }
+        });
+        loadQuiz();
+      }
+
+      loadQuiz();
+
+      // ==========================================
+      // DARK / LIGHT THEME
+      // ==========================================
+      const themeBtn = document.getElementById("themeBtn");
+      const saved = localStorage.getItem("auxVerbsTheme") || "light";
+      document.documentElement.setAttribute("data-theme", saved);
+      themeBtn.innerHTML =
+        saved === "dark"
+          ? '<i class="fa-solid fa-sun"></i>'
+          : '<i class="fa-solid fa-moon"></i>';
+
+      themeBtn.addEventListener("click", () => {
+        const next =
+          document.documentElement.getAttribute("data-theme") === "dark"
+            ? "light"
+            : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("auxVerbsTheme", next);
+        themeBtn.innerHTML =
+          next === "dark"
+            ? '<i class="fa-solid fa-sun"></i>'
+            : '<i class="fa-solid fa-moon"></i>';
+      });
+    </script>
+  </body>
+</html>
